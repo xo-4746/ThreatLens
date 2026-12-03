@@ -1,8 +1,7 @@
-# CYBROT ThreatLens v0.6
+# ThreatLens v0.6
 
 ## Overview
-CYBROT ThreatLens is a cybersecurity threat analysis and investigation platform developed as a research and development prototype.
-
+ThreatLens is a cybersecurity threat analysis and investigation platform developed by Brittany Stone. It is designed to support security operations, threat intelligence, phishing detection, malware analysis, and digital forensic investigations through a centralized dashboard.
 ## Features
 - Security Operations Center Dashboard
 - Email and Phishing Analysis
