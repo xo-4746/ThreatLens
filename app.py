@@ -27,7 +27,7 @@ from threat_intelligence import lookup_file_hash
 from yara_engine import scan_with_yara
 
 st.set_page_config(
-	page_title="CYBROT ThreatLens",
+	page_title="ThreatLens",
 	page_icon="🛡️",
 	layout="wide"
 )
@@ -85,9 +85,9 @@ h1, h2, h3 {
 
 # HEADER
 
-st.title("🛡️ CYBROT ThreatLens")
+st.title("🛡️ ThreatLens")
 st.caption(
-	"INTELLIGENT THREAT INVESTIGATION PLATFORM | v0.3"
+	"INTELLIGENT THREAT INVESTIGATION PLATFORM | v0.6"
 )
 
 st.divider()
@@ -114,7 +114,7 @@ module = st.sidebar.radio(
 
 st.sidebar.divider()
 st.sidebar.success("● System Online")
-st.sidebar.caption("CYBROT ThreatLens v0.5")
+st.sidebar.caption("ThreatLens v0.6")
 st.sidebar.caption("Research & Development Prototype")
 
 
@@ -1866,7 +1866,7 @@ elif module == "Threat Intelligence":
 st.divider()
 
 st.caption(
-	"CYBROT ThreatLens v0.6 | "
+	"ThreatLens v0.6 | "
 	"Cybersecurity Research & Development | "
 	"Automated Heuristic Investigation"
 )
