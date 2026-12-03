@@ -65,7 +65,7 @@ def save_investigation(module, result):
 			result.get("indicator", "")
 		))
 
-		return f"CYBROT-TL-{cursor.lastrowid:04d}"
+		return f"TL-{cursor.lastrowid:04d}"
 
 
 def get_investigations():
