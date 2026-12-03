@@ -57,7 +57,7 @@ def page_footer(canvas, document):
 
     canvas.drawString(
         40, 30,
-        "CYBROT ThreatLens v0.4 | Investigation Report"
+        "ThreatLens v0.6 | Investigation Report"
     )
 
     canvas.drawRightString(
@@ -78,8 +78,8 @@ def generate_report(record):
         leftMargin=40,
         topMargin=42,
         bottomMargin=55,
-        title="CYBROT ThreatLens Investigation Report",
-        author="CYBROT ThreatLens",
+        title="ThreatLens Investigation Report",
+        author="ThreatLens",
     )
 
     styles = getSampleStyleSheet()
@@ -163,7 +163,7 @@ def generate_report(record):
     # REPORT HEADER
 
     elements.append(
-        Paragraph("CYBROT ThreatLens", styles["ReportTitle"])
+        Paragraph("ThreatLens", styles["ReportTitle"])
     )
 
     elements.append(Paragraph(
@@ -446,7 +446,7 @@ def generate_report(record):
     ))
 
     elements.append(Paragraph(
-        "CYBROT ThreatLens is a research and development "
+        "ThreatLens is a research and development "
         "prototype. Risk scores are based on automated "
         "heuristic rules and do not represent a verified "
         "probability of malicious activity. A low score "
