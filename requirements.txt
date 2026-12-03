@@ -1,0 +1,9 @@
+streamlit
+pandas
+altair
+requests
+python-dotenv
+opencv-python-headless
+numpy
+reportlab
+yara-python
